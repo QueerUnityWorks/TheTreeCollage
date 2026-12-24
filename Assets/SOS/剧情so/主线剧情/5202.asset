@@ -13,29 +13,29 @@ MonoBehaviour:
   m_Name: 5202
   m_EditorClassIdentifier: 
   nodeID: 5202
-  speakerName: "\u536B\u751F\u6240\u5E74\u8F7B\u533B\u751F"
-  dialogueText: "\u9009\u62E9\u5982\u4F55\u56DE\u5E94\u5E74\u8F7B\u533B\u751F\u3002"
+  speakerName: "旁白"
+  dialogueText: "诊桌上摆着两摞病历。左边写着“已愈”，右边写着“失访”。两摞一般高。"
   cgImage: {fileID: 0}
-  characterImageIndex: 7
-  nextNodeID: 
+  characterImageIndex: -1
+  nextNodeID: ''
   returnToNormalModeOnNext: 0
   rewardClue: {fileID: 0}
-  flagOnEnter: 
+  flagOnEnter: ''
   isEnding: 0
   endingType: 0
   choices:
-  - choiceText: "\u4E3A\u4EC0\u4E48\uFF1F"
+  - choiceText: "问起那些没再来的人"
     nextNodeID: 5203
     requiredClue: {fileID: 0}
-    requiredFlag: 
-    flagOnChoose: 
-  - choiceText: "\u8FD9\u6709\u4E00\u672C\u7B14\u8BB0"
+    requiredFlag: ''
+    flagOnChoose: ''
+  - choiceText: "用铁钥匙去里间"
+    nextNodeID: 5210
+    requiredClue: {fileID: 11400000, guid: 66d8c2cd60afba941a9e227aeda7aee1, type: 2}
+    requiredFlag: ''
+    flagOnChoose: ''
+  - choiceText: "拿出笔记，问他最后一页"
     nextNodeID: 5204
     requiredClue: {fileID: 11400000, guid: e13c43b24c4d25546a7d096047bcb7c1, type: 2}
-    requiredFlag: 
-    flagOnChoose: 
-  - choiceText: "\u4F60\u77E5\u9053\u8FD9\u5C01\u4FE1\u5417"
-    nextNodeID: 9101
-    requiredClue: {fileID: 11400000, guid: a81b1c776df2ea6438719d4d546a9c6e, type: 2}
-    requiredFlag: 
-    flagOnChoose: 
+    requiredFlag: ''
+    flagOnChoose: ''

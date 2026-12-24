@@ -13,14 +13,14 @@ MonoBehaviour:
   m_Name: 5402
   m_EditorClassIdentifier: 
   nodeID: 5402
-  speakerName: "\u65C1\u767D"
-  dialogueText: "\u5728\u6C34\u4E95\u4E2D\u53D6\u5F97\u9508\u8680\u516B\u9762\u5251\u3002"
-  cgImage: {fileID: 21300000, guid: 742e0c2bd8354a64491364fb9515e219, type: 3}
-  characterImageIndex: 10
-  nextNodeID: 5001
+  speakerName: "旁白"
+  dialogueText: "一把锈得发红的八面剑卡在铁链中。剑柄缠着块蓝布，布上绣着一个“柏”字。"
+  cgImage: {fileID: 0}
+  characterImageIndex: -1
+  nextNodeID: 5406
   returnToNormalModeOnNext: 0
   rewardClue: {fileID: 11400000, guid: f9330ebbcb5d1034280ae5fdfd533ca0, type: 2}
-  flagOnEnter: 
+  flagOnEnter: ''
   isEnding: 0
   endingType: 0
   choices: []

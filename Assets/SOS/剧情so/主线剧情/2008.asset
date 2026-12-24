@@ -13,14 +13,14 @@ MonoBehaviour:
   m_Name: 2008
   m_EditorClassIdentifier: 
   nodeID: 2008
-  speakerName: "\u5C0F\u660E"
-  dialogueText: "\u90A3\u9648\u5976\u5976\u5462\uFF1F"
+  speakerName: "小明"
+  dialogueText: "陈奶奶还在桥头卖糕吗？"
   cgImage: {fileID: 0}
-  characterImageIndex: 0
+  characterImageIndex: -1
   nextNodeID: 2009
   returnToNormalModeOnNext: 0
   rewardClue: {fileID: 0}
-  flagOnEnter: 
+  flagOnEnter: ''
   isEnding: 0
   endingType: 0
   choices: []

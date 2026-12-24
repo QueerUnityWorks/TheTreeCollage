@@ -13,14 +13,14 @@ MonoBehaviour:
   m_Name: 2011
   m_EditorClassIdentifier: 
   nodeID: 2011
-  speakerName: "\u65C1\u767D"
-  dialogueText: "\u6BCF\u5929\u90FD\u6709\u7164\u77FF\u4ECE\u77FF\u4E95\u53E3\u9001\u51FA\uFF0C\u5806\u4E0A\u5361\u8F66\uFF0C\u9001\u5165\u6D53\u70DF\u6EDA\u6EDA\u7684\u5DE5\u5382\uFF0C\u6700\u540E\u53D8\u6210\u949E\u7968\u3002"
+  speakerName: "旁白"
+  dialogueText: "浮雕上的卡车满载着煤，一辆接一辆驶向厂房。最边上，有人刻了个抱着玻璃瓶的青年。"
   cgImage: {fileID: 21300000, guid: 7d60ae309e2f1c244859d296b23af177, type: 3}
-  characterImageIndex: 10
+  characterImageIndex: -1
   nextNodeID: 2012
   returnToNormalModeOnNext: 0
   rewardClue: {fileID: 0}
-  flagOnEnter: 
+  flagOnEnter: ''
   isEnding: 0
   endingType: 0
   choices: []

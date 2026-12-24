@@ -13,14 +13,14 @@ MonoBehaviour:
   m_Name: 9001
   m_EditorClassIdentifier: 
   nodeID: 9001
-  speakerName: "\u65C1\u767D"
-  dialogueText: "\u5173\u952E\u9053\u5177\u4E0D\u8DB3\uFF0C\u6216\u5C0F\u660E\u505A\u51FA\u4E86\u9519\u8BEF\u9009\u62E9\u3002"
+  speakerName: "旁白"
+  dialogueText: "第二天，母亲照例下了三碗面。父亲端起一碗，想了半天，问家里什么时候添了副筷子。"
   cgImage: {fileID: 0}
-  characterImageIndex: 10
+  characterImageIndex: -1
   nextNodeID: 9002
   returnToNormalModeOnNext: 0
   rewardClue: {fileID: 0}
-  flagOnEnter: 
+  flagOnEnter: ''
   isEnding: 0
   endingType: 0
   choices: []

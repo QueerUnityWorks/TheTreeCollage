@@ -13,14 +13,14 @@ MonoBehaviour:
   m_Name: 6004
   m_EditorClassIdentifier: 
   nodeID: 6004
-  speakerName: "\u65C1\u767D"
-  dialogueText: "\u5B9D\u6811\u7684\u81F4\u5E7B\u4F5C\u7528\u5E76\u975E\u65E0\u6CD5\u6D88\u89E3\uFF0C\u5B83\u4F3C\u4E4E\u5BF9\u4E59\u9187\u6709\u75C5\u6001\u538C\u6076\u3002"
+  speakerName: "旁白"
+  dialogueText: "酒沿剑刃流下。树藤卷起，露出一截矿井的铁轨。远处传来的轰鸣声，原来是绞车在空转。"
   cgImage: {fileID: 21300000, guid: b5bb1579055e9764d9a09a520de45c67, type: 3}
-  characterImageIndex: 10
+  characterImageIndex: -1
   nextNodeID: 6005
   returnToNormalModeOnNext: 0
   rewardClue: {fileID: 0}
-  flagOnEnter: 
+  flagOnEnter: ''
   isEnding: 0
   endingType: 0
   choices: []

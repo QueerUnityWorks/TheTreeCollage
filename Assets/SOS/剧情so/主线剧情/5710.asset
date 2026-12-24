@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c79f850537267a4409c033f07ec04f10, type: 3}
+  m_Name: 5710
+  m_EditorClassIdentifier:
+  nodeID: 5710
+  speakerName: "陈爷爷"
+  dialogueText: "你念吧。念完你就知道，光凭一张纸，他们能说你少算了谁。"
+  cgImage: {fileID: 0}
+  characterImageIndex: -1
+  nextNodeID: ''
+  returnToNormalModeOnNext: 0
+  rewardClue: {fileID: 0}
+  flagOnEnter: ''
+  isEnding: 0
+  endingType: 0
+  choices:
+  - choiceText: "拿出车票背面的拓印"
+    nextNodeID: 8300
+    requiredClue: {fileID: 0}
+    requiredFlag: FLAG_COUNT
+    flagOnChoose: ''
+  - choiceText: "先把蓝联收好"
+    nextNodeID: 5601
+    requiredClue: {fileID: 0}
+    requiredFlag: ''
+    flagOnChoose: ''

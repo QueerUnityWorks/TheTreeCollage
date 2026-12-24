@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c79f850537267a4409c033f07ec04f10, type: 3}
+  m_Name: 5403
+  m_EditorClassIdentifier:
+  nodeID: 5403
+  speakerName: "旁白"
+  dialogueText: "井绳收上来一半就卡住了。井底有什么东西在往回拽。"
+  cgImage: {fileID: 0}
+  characterImageIndex: -1
+  nextNodeID: ''
+  returnToNormalModeOnNext: 0
+  rewardClue: {fileID: 0}
+  flagOnEnter: ''
+  isEnding: 0
+  endingType: 0
+  choices:
+  - choiceText: "放松绳子，等它松手"
+    nextNodeID: 5404
+    requiredClue: {fileID: 0}
+    requiredFlag: ''
+    flagOnChoose: ''
+  - choiceText: "照树下的节奏敲井栏"
+    nextNodeID: 5405
+    requiredClue: {fileID: 0}
+    requiredFlag: FLAG_KNOCK
+    flagOnChoose: ''
+  - choiceText: "先离开井台"
+    nextNodeID: 5040
+    requiredClue: {fileID: 0}
+    requiredFlag: ''
+    flagOnChoose: ''

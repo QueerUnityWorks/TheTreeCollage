@@ -13,14 +13,14 @@ MonoBehaviour:
   m_Name: 4001
   m_EditorClassIdentifier: 
   nodeID: 4001
-  speakerName: "\u7236\u4EB2"
-  dialogueText: "\u513F\uFF0C\u4F60\u592A\u7D2F\u4E86\uFF0C\u6765\u5403\u70B9\u5927\u767D\u5154\u5976\u7CD6\u2026\u2026"
+  speakerName: "父亲"
+  dialogueText: "先含块糖。小时候你做噩梦，我就给你一颗。等糖化完了，咱再说。"
   cgImage: {fileID: 0}
-  characterImageIndex: 1
+  characterImageIndex: -1
   nextNodeID: 4002
   returnToNormalModeOnNext: 0
   rewardClue: {fileID: 11400000, guid: d0c33dfbd04e79a4096dc23200573d9c, type: 2}
-  flagOnEnter: 
+  flagOnEnter: ''
   isEnding: 0
   endingType: 0
   choices: []

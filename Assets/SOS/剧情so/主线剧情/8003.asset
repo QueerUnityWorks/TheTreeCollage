@@ -13,14 +13,14 @@ MonoBehaviour:
   m_Name: 8003
   m_EditorClassIdentifier: 
   nodeID: 8003
-  speakerName: "\u7236\u4EB2"
-  dialogueText: "\uFF08\u6C89\u9ED8\uFF0C\u62FF\u51FA\u4E00\u6839\u70DF\uFF0C\u6700\u7EC8\u8FD8\u662F\u6CA1\u6709\u70B9\u71C3\uFF0C\u53EA\u662F\u542B\u7740\u3002\uFF09"
-  cgImage: {fileID: 21300000, guid: c29aba70a09068d4383fc97b2316cabe, type: 3}
-  characterImageIndex: 1
+  speakerName: "父亲"
+  dialogueText: "他要是走了，我就得替他下去。你那会儿还没断奶。我怕。"
+  cgImage: {fileID: 0}
+  characterImageIndex: -1
   nextNodeID: 8004
   returnToNormalModeOnNext: 0
   rewardClue: {fileID: 0}
-  flagOnEnter: 
+  flagOnEnter: ''
   isEnding: 0
   endingType: 0
   choices: []

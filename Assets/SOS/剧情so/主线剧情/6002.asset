@@ -13,14 +13,14 @@ MonoBehaviour:
   m_Name: 6002
   m_EditorClassIdentifier: 
   nodeID: 6002
-  speakerName: "\u53E4\u795E"
-  dialogueText: "\u7F6A\u4EBA\u2026\u2026\u4EA4\u7ED9\u6211\u2026\u2026\u6495\u788E\u2026\u2026"
-  cgImage: {fileID: 21300000, guid: 307e1917f172f474f8f1e27bf2256508, type: 3}
-  characterImageIndex: 11
+  speakerName: "古神"
+  dialogueText: "你爹替他签了字。你替他应一声。此后你们父子，都不必再疼。"
+  cgImage: {fileID: 0}
+  characterImageIndex: -1
   nextNodeID: 6003
   returnToNormalModeOnNext: 0
   rewardClue: {fileID: 0}
-  flagOnEnter: 
+  flagOnEnter: ''
   isEnding: 0
   endingType: 0
   choices: []

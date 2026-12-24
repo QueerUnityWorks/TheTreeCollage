@@ -13,14 +13,14 @@ MonoBehaviour:
   m_Name: 5501
   m_EditorClassIdentifier: 
   nodeID: 5501
-  speakerName: "\u9648\u5976\u5976"
-  dialogueText: "\u9648\u5976\u5976\u7ED9\u4E86\u5C0F\u660E\u4E00\u5757\u7EA2\u7CD6\u7CD5\uFF0C\u9648\u6625\u67CF\u4ECE\u524D\u5F88\u7231\u5403\u3002"
+  speakerName: "陈奶奶"
+  dialogueText: "这块给你带着。你春柏叔生前最爱那圈焦边，小时候连包糕的纸都得舔一下。"
   cgImage: {fileID: 0}
   characterImageIndex: 4
-  nextNodeID: 5001
+  nextNodeID: 5502
   returnToNormalModeOnNext: 0
   rewardClue: {fileID: 11400000, guid: 6830ebbea8794474589f111b515437a9, type: 2}
-  flagOnEnter: 
+  flagOnEnter: ''
   isEnding: 0
   endingType: 0
   choices: []

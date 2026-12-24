@@ -13,14 +13,14 @@ MonoBehaviour:
   m_Name: 2003
   m_EditorClassIdentifier: 
   nodeID: 2003
-  speakerName: "\u65C1\u767D"
-  dialogueText: "\u4E00\u4F4D\u8001\u4EBA\u4ECE\u7236\u5B50\u4E8C\u4EBA\u8EAB\u8FB9\u6162\u8DD1\u800C\u8FC7\uFF0C\u8EAB\u4F53\u770B\u8D77\u6765\u5F02\u5E38\u786C\u6717\u3002"
+  speakerName: "旁白"
+  dialogueText: "一位老人从他们身边跑过。左裤腿空荡荡地卷到膝盖下，露出一截旧支架。"
   cgImage: {fileID: 0}
-  characterImageIndex: 10
+  characterImageIndex: -1
   nextNodeID: 2004
   returnToNormalModeOnNext: 0
   rewardClue: {fileID: 0}
-  flagOnEnter: 
+  flagOnEnter: ''
   isEnding: 0
   endingType: 0
   choices: []

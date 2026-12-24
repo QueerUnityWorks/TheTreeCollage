@@ -52,6 +52,8 @@ public class StoryNodeSO : ScriptableObject
     [Tooltip("结局类型。只有 isEnding 为 true 时才有实际语义。")]
     public EndingType endingType;
 
+    public string endingTitle;
+
     [Header("分支")]
     [Tooltip("当前节点可供玩家选择的分支列表。StoryManager 会按列表顺序生成/刷新选择按钮。")]
     public List<StoryChoice> choices = new List<StoryChoice>();

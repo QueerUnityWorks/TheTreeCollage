@@ -10,6 +10,7 @@ using UnityEngine.Events;
 /// </summary>
 public class WhackGameController : MonoBehaviour
 {
+    public event System.Action<WhackTarget> TargetSpawned;
     [Header("难度配置")]
     [Tooltip("可选难度配置列表。通过 currentConfigIndex 选择当前难度。")]
     public WhackGameConfigSO[] configs = new WhackGameConfigSO[0];
@@ -363,6 +364,7 @@ public class WhackGameController : MonoBehaviour
 
         Vector3 spawnPosition = GetRandomSpawnPosition();
         WhackTarget target = Instantiate(targetPrefab, spawnPosition, Quaternion.identity, targetParent);
+        TargetSpawned?.Invoke(target);
         target.ResetTarget();
         activeTargets.Add(target);
         StartCoroutine(RemoveTargetAfterLifetime(target));

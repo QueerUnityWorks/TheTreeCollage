@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c79f850537267a4409c033f07ec04f10, type: 3}
+  m_Name: 8401
+  m_EditorClassIdentifier:
+  nodeID: 8401
+  speakerName: "旁白"
+  dialogueText: "管道那头响起一阵碗筷碰撞声。陈春柏低头看了看身上那件湿衣裳，用力拧了一把。"
+  cgImage: {fileID: 0}
+  characterImageIndex: -1
+  nextNodeID: 8402
+  returnToNormalModeOnNext: 0
+  rewardClue: {fileID: 0}
+  flagOnEnter: ''
+  isEnding: 0
+  endingType: 0
+  choices: []

@@ -13,14 +13,15 @@ MonoBehaviour:
   m_Name: 9102
   m_EditorClassIdentifier: 
   nodeID: 9102
-  speakerName: "\u65C1\u767D"
-  dialogueText: "\u6700\u51F6\u6700\u6076\u4E4B\u7269\uFF0C\u83AB\u8FC7\u4EBA\u5FC3\u3002"
+  speakerName: "小明"
+  dialogueText: "我再没找见我爹。后来他们跟我说，那晚上，树根本没动过。"
   cgImage: {fileID: 0}
-  characterImageIndex: 10
-  nextNodeID: 
-  returnToNormalModeOnNext: 1
+  characterImageIndex: -1
+  nextNodeID: ''
+  returnToNormalModeOnNext: 0
   rewardClue: {fileID: 0}
-  flagOnEnter: 
+  flagOnEnter: ''
   isEnding: 1
   endingType: 3
+  endingTitle: "莫过人心"
   choices: []

@@ -13,14 +13,14 @@ MonoBehaviour:
   m_Name: 6007
   m_EditorClassIdentifier: 
   nodeID: 6007
-  speakerName: "\u65C1\u767D"
-  dialogueText: "\u53E4\u795E\u7684\u653B\u51FB\u9010\u6E10\u5E73\u606F\uFF0C\u5B83\u7684\u52A8\u4F5C\u53D8\u5F97\u56F0\u60D1\u800C\u6DF7\u4E71\uFF0C\u67D0\u4E9B\u4E0D\u8BE5\u5B58\u5728\u7684\u8BB0\u5FC6\u6B63\u5728\u6495\u626F\u5B83\u3002"
+  speakerName: "旁白"
+  dialogueText: "糕还热着。青年把焦边一点点撕下来，含在嘴里。那张泡得发白的脸上，慢慢浮出一对酒窝。"
   cgImage: {fileID: 21300000, guid: d6144b59308442542830a1582c9907ff, type: 3}
-  characterImageIndex: 10
-  nextNodeID: 6008
+  characterImageIndex: -1
+  nextNodeID: 6009
   returnToNormalModeOnNext: 0
   rewardClue: {fileID: 0}
-  flagOnEnter: 
+  flagOnEnter: ''
   isEnding: 0
   endingType: 0
   choices: []

@@ -13,14 +13,14 @@ MonoBehaviour:
   m_Name: 6005
   m_EditorClassIdentifier: 
   nodeID: 6005
-  speakerName: "\u65C1\u767D"
-  dialogueText: "\u5B83\u4E0D\u518D\u62E8\u5F04\u996E\u9152\u4E4B\u4EBA\u7684\u601D\u7EF4\uFF0C\u5374\u4ECD\u80FD\u5728\u7269\u7406\u5C42\u9762\u78BE\u788E\u654C\u4EBA\u3002"
-  cgImage: {fileID: 21300000, guid: b5bb1579055e9764d9a09a520de45c67, type: 3}
-  characterImageIndex: 10
-  nextNodeID: 6006
+  speakerName: "旁白"
+  dialogueText: "轨道尽头坐着一个浑身湿透的青年。他在解饭盒上的扣子，两只手抖个不停。"
+  cgImage: {fileID: 0}
+  characterImageIndex: -1
+  nextNodeID: 6010
   returnToNormalModeOnNext: 0
   rewardClue: {fileID: 0}
-  flagOnEnter: 
+  flagOnEnter: ''
   isEnding: 0
   endingType: 0
   choices: []

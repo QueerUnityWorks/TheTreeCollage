@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c79f850537267a4409c033f07ec04f10, type: 3}
+  m_Name: 5207
+  m_EditorClassIdentifier:
+  nodeID: 5207
+  speakerName: "年轻医生"
+  dialogueText: "上回我写在挂号簿上。第二天，那六个人全来劝我吃果子，连劝我的话都一模一样。"
+  cgImage: {fileID: 0}
+  characterImageIndex: -1
+  nextNodeID: ''
+  returnToNormalModeOnNext: 0
+  rewardClue: {fileID: 0}
+  flagOnEnter: ''
+  isEnding: 0
+  endingType: 0
+  choices:
+  - choiceText: "约他在广播站碰头"
+    nextNodeID: 5208
+    requiredClue: {fileID: 0}
+    requiredFlag: ''
+    flagOnChoose: FLAG_RESCUE
+  - choiceText: "把名单收好，先走"
+    nextNodeID: 5030
+    requiredClue: {fileID: 0}
+    requiredFlag: ''
+    flagOnChoose: ''

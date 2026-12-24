@@ -13,29 +13,29 @@ MonoBehaviour:
   m_Name: 7002
   m_EditorClassIdentifier: 
   nodeID: 7002
-  speakerName: "\u65C1\u767D"
-  dialogueText: "\u6700\u7EC8\u6289\u62E9\u3002"
+  speakerName: "旁白"
+  dialogueText: "院外传来头班车的喇叭声。父亲把身份证放在饭桌上，推到了小明跟前。"
   cgImage: {fileID: 0}
-  characterImageIndex: 10
-  nextNodeID: 
-  returnToNormalModeOnNext: 1
+  characterImageIndex: -1
+  nextNodeID: ''
+  returnToNormalModeOnNext: 0
   rewardClue: {fileID: 0}
-  flagOnEnter: 
+  flagOnEnter: ''
   isEnding: 0
   endingType: 0
   choices:
-  - choiceText: "\u6709\u4E9B\u7F6A\u4E1A\u65E0\u7531\u5BBD\u6055"
+  - choiceText: "拿出信，请父亲去自首"
     nextNodeID: 8001
     requiredClue: {fileID: 11400000, guid: a81b1c776df2ea6438719d4d546a9c6e, type: 2}
     requiredFlag: FLAG_HIDE_TRUTH
-    flagOnChoose: 
-  - choiceText: "\u6709\u4E9B\u4E8B\u60C5\u5E94\u88AB\u9057\u5FD8"
+    flagOnChoose: ''
+  - choiceText: "陪父亲去陈家作证"
+    nextNodeID: 8500
+    requiredClue: {fileID: 0}
+    requiredFlag: FLAG_WITNESS
+    flagOnChoose: ''
+  - choiceText: "收起证件，先去看病"
     nextNodeID: 8101
     requiredClue: {fileID: 0}
-    requiredFlag: FLAG_TOLD_FATHER
-    flagOnChoose: 
-  - choiceText: "\u8FD9\u5230\u5E95\u662F\u5565\u554A"
-    nextNodeID: 8101
-    requiredClue: {fileID: 0}
-    requiredFlag: 
-    flagOnChoose: 
+    requiredFlag: ''
+    flagOnChoose: ''

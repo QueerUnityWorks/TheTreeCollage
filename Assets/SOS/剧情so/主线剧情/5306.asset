@@ -13,14 +13,14 @@ MonoBehaviour:
   m_Name: 5306
   m_EditorClassIdentifier: 
   nodeID: 5306
-  speakerName: "\u75AF\u75AF\u766B\u766B\u7684\u9053\u58EB"
-  dialogueText: "\u9752\u94DC\u94F8\u810A\u7389\u4E3A\u748E\uFF0C\u5323\u5E95\u957F\u9E23\u864E\u8C79\u60CA\u3002\u516B\u9762\u5BD2\u5149\u51DD\u7D2B\u6C14\uFF0C\u5343\u5E74\u82F1\u9B44\u5316\u971C\u950B\u3002"
+  speakerName: "道士"
+  dialogueText: "剑锋朝上，剖开的是树皮。剑尖朝下，你听听，底下是不是还连着根铁管？"
   cgImage: {fileID: 0}
-  characterImageIndex: 8
-  nextNodeID: 5001
+  characterImageIndex: -1
+  nextNodeID: 5307
   returnToNormalModeOnNext: 0
   rewardClue: {fileID: 0}
-  flagOnEnter: 
+  flagOnEnter: ''
   isEnding: 0
   endingType: 0
   choices: []

@@ -13,14 +13,24 @@ MonoBehaviour:
   m_Name: 5301
   m_EditorClassIdentifier: 
   nodeID: 5301
-  speakerName: "\u65C1\u767D"
-  dialogueText: "\u8001\u9053\u89C2\u5165\u53E3\u88AB\u9501\u4F4F\uFF0C\u9700\u8981\u94DC\u94A5\u5319\u6253\u5F00\u3002"
+  speakerName: "旁白"
+  dialogueText: "风从门缝钻出来，隐约有人在里面背诗。锁孔里塞着一缕蓝布。"
   cgImage: {fileID: 0}
-  characterImageIndex: 10
-  nextNodeID: 5302
+  characterImageIndex: -1
+  nextNodeID: ''
   returnToNormalModeOnNext: 0
   rewardClue: {fileID: 0}
-  flagOnEnter: 
+  flagOnEnter: ''
   isEnding: 0
   endingType: 0
-  choices: []
+  choices:
+  - choiceText: "用铜钥匙开门"
+    nextNodeID: 5302
+    requiredClue: {fileID: 11400000, guid: f7b530328c220b64585bb3980bd96d43, type: 2}
+    requiredFlag: ''
+    flagOnChoose: ''
+  - choiceText: "回井台找钥匙"
+    nextNodeID: 5040
+    requiredClue: {fileID: 0}
+    requiredFlag: ''
+    flagOnChoose: ''

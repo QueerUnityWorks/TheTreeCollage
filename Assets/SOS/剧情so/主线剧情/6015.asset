@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c79f850537267a4409c033f07ec04f10, type: 3}
+  m_Name: 6015
+  m_EditorClassIdentifier:
+  nodeID: 6015
+  speakerName: "旁白"
+  dialogueText: "小明伸手去接，另一只手比他更快。父亲赤脚站在煤渣里，脚上满是血。"
+  cgImage: {fileID: 0}
+  characterImageIndex: -1
+  nextNodeID: ''
+  returnToNormalModeOnNext: 0
+  rewardClue: {fileID: 0}
+  flagOnEnter: ''
+  isEnding: 0
+  endingType: 0
+  choices:
+  - choiceText: "用糖纸和父亲相认"
+    nextNodeID: 6040
+    requiredClue: {fileID: 0}
+    requiredFlag: FLAG_SIGNAL
+    flagOnChoose: ''
+  - choiceText: "先扶他回家"
+    nextNodeID: 6008
+    requiredClue: {fileID: 0}
+    requiredFlag: ''
+    flagOnChoose: ''
+  - choiceText: "认一认那根蓝线"
+    nextNodeID: 6043
+    requiredClue: {fileID: 0}
+    requiredFlag: FLAG_COAL
+    flagOnChoose: ''

@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c79f850537267a4409c033f07ec04f10, type: 3}
+  m_Name: 1012
+  m_EditorClassIdentifier:
+  nodeID: 1012
+  speakerName: "旁白"
+  dialogueText: "母亲把一双湿鞋搁到门槛上。鞋底嵌着几粒亮晶晶的黑渣。"
+  cgImage: {fileID: 0}
+  characterImageIndex: -1
+  nextNodeID: ''
+  returnToNormalModeOnNext: 0
+  rewardClue: {fileID: 0}
+  flagOnEnter: ''
+  isEnding: 0
+  endingType: 0
+  choices:
+  - choiceText: "问母亲怎么记得这么准"
+    nextNodeID: 1020
+    requiredClue: {fileID: 0}
+    requiredFlag: ''
+    flagOnChoose: FLAG_WATCH
+  - choiceText: "翻开父亲的鞋底"
+    nextNodeID: 1030
+    requiredClue: {fileID: 0}
+    requiredFlag: ''
+    flagOnChoose: FLAG_COAL

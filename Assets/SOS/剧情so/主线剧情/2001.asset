@@ -13,14 +13,14 @@ MonoBehaviour:
   m_Name: 2001
   m_EditorClassIdentifier: 
   nodeID: 2001
-  speakerName: "\u65C1\u767D"
-  dialogueText: "\u5C0F\u660E\u7684\u6545\u4E61\u69D0\u5761\u4E61\u5E76\u4E0D\u8D2B\u7A77\uFF0C\u76F8\u53CD\uFF0C\u8FD8\u662F\u5341\u91CC\u516B\u4E61\u6709\u540D\u7684\u201C\u5148\u5BCC\u6751\u201D\u3002"
+  speakerName: "旁白"
+  dialogueText: "从小明家到村口，要穿过一排青砖楼。每家门楣上都嵌着半块磨亮的煤。"
   cgImage: {fileID: 0}
-  characterImageIndex: 10
+  characterImageIndex: -1
   nextNodeID: 2002
   returnToNormalModeOnNext: 0
   rewardClue: {fileID: 0}
-  flagOnEnter: 
+  flagOnEnter: ''
   isEnding: 0
   endingType: 0
   choices: []

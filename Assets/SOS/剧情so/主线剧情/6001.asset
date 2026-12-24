@@ -13,14 +13,14 @@ MonoBehaviour:
   m_Name: 6001
   m_EditorClassIdentifier: 
   nodeID: 6001
-  speakerName: "\u65C1\u767D"
-  dialogueText: "\u5C0F\u660E\u53C8\u56DE\u5230\u4E86\u90A3\u9897\u6811\u524D\u3002\u5B83\u662F\u5DF2\u7ECF\u8150\u70C2\u7684\u6625\u5929\uFF0C\u662F\u53E5\u8292\u6B7B\u540E\u6CDB\u51FA\u7684\u5C38\u6C34\u3002"
+  speakerName: "旁白"
+  dialogueText: "酒瓶刚越过红绳，三十一盏矿灯齐刷刷地暗了。最后一盏悬在伸手就能碰到的地方。"
   cgImage: {fileID: 21300000, guid: 307e1917f172f474f8f1e27bf2256508, type: 3}
-  characterImageIndex: 10
+  characterImageIndex: -1
   nextNodeID: 6002
   returnToNormalModeOnNext: 0
   rewardClue: {fileID: 0}
-  flagOnEnter: 
+  flagOnEnter: ''
   isEnding: 0
   endingType: 0
   choices: []

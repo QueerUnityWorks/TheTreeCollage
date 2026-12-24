@@ -29,7 +29,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0.6296, y: 0.6518, z: 0}
-  m_LocalScale: {x: 2.9675, y: 3.037, z: 1}
+  m_LocalScale: {x: 0.098086126, y: 0.098086126, z: 0.098086126}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
@@ -75,12 +75,12 @@ SpriteRenderer:
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: 5
-  m_Sprite: {fileID: 21300000, guid: 251940780d703334284f7f0d0ac9f783, type: 3}
+  m_Sprite: {fileID: 21300000, guid: 51fcaabeced4614469b0a3275a738550, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
-  m_Size: {x: 0.64, y: 0.64}
+  m_Size: {x: 12.54, y: 12.54}
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
@@ -118,9 +118,9 @@ CircleCollider2D:
   m_IsTrigger: 0
   m_UsedByEffector: 0
   m_UsedByComposite: 0
-  m_Offset: {x: 0.01946952, y: -0.005707071}
+  m_Offset: {x: 0, y: 0}
   serializedVersion: 2
-  m_Radius: 0.19253953
+  m_Radius: 6.3954
 --- !u!114 &738786793546607181
 MonoBehaviour:
   m_ObjectHideFlags: 0

@@ -13,14 +13,14 @@ MonoBehaviour:
   m_Name: 1003
   m_EditorClassIdentifier: 
   nodeID: 1003
-  speakerName: "\u7236\u4EB2"
-  dialogueText: "\u65E9\u597D\u4E86\uFF0C\u4ECA\u5E74\u653E\u5047\u548B\u8FD9\u4E48\u65E9\uFF1F"
+  speakerName: "父亲"
+  dialogueText: "你妈嫌我唱得难听，轰我出来扫院子。进屋，给你留着面呢。"
   cgImage: {fileID: 0}
   characterImageIndex: 1
   nextNodeID: 1004
   returnToNormalModeOnNext: 0
   rewardClue: {fileID: 0}
-  flagOnEnter: 
+  flagOnEnter: ''
   isEnding: 0
   endingType: 0
   choices: []

@@ -9,6 +9,7 @@ using UnityEngine.EventSystems;
 /// </summary>
 public class WhackTarget : MonoBehaviour, IPointerClickHandler
 {
+    public WhackGameController Owner { get; set; }
     public enum HitAction
     {
         Hide,
@@ -52,7 +53,7 @@ public class WhackTarget : MonoBehaviour, IPointerClickHandler
     /// </summary>
     public void Hit()
     {
-        if (!enabled || (canHitOnlyOnce && HasBeenHit))
+        if (!enabled || (Owner && (Owner.IsPaused || !Owner.IsPlaying)) || (canHitOnlyOnce && HasBeenHit))
         {
             return;
         }

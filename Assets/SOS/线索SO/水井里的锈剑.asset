@@ -17,4 +17,4 @@ MonoBehaviour:
   clueImage: {fileID: 21300000, guid: 1653e025187a5f343ae7522efc709117, type: 3}
   clueId: 3
   isKeyClue: 1
-  storyFlagOnCollect: FLAG_GOT_WHITE_RABBIT_CANDY
+  storyFlagOnCollect: FLAG_GOT_RUSTY_SWORD
