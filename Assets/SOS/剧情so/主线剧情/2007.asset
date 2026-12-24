@@ -13,14 +13,14 @@ MonoBehaviour:
   m_Name: 2007
   m_EditorClassIdentifier: 
   nodeID: 2007
-  speakerName: "\u7236\u4EB2"
-  dialogueText: "\u65E9\u597D\u5566\uFF0C\u6258\u5B9D\u6811\u7684\u798F\u3002"
+  speakerName: "陈爷爷"
+  dialogueText: "今儿轮你点名。记住，听见井下答应了，别多算一个。"
   cgImage: {fileID: 0}
-  characterImageIndex: 1
-  nextNodeID: 2008
+  characterImageIndex: -1
+  nextNodeID: 2020
   returnToNormalModeOnNext: 0
   rewardClue: {fileID: 0}
-  flagOnEnter: 
+  flagOnEnter: ''
   isEnding: 0
   endingType: 0
   choices: []

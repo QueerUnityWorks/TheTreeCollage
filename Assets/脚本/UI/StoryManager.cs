@@ -6,6 +6,14 @@ using UnityEngine.UI;
 
 public class StoryManager : MonoBehaviour
 {
+    public event System.Action<StoryNodeSO> NodeShown;
+    public event System.Action StoryClosed;
+
+    public StoryNodeSO FindNode(string id)
+    {
+        return !string.IsNullOrEmpty(id) && storyNodeLookup.TryGetValue(id, out var node) ? node : null;
+    }
+
     private const string CharacterSpriteIndexNotesText =
         "-1：不显示立绘\n" +
         "0：小明\n" +
@@ -137,6 +145,11 @@ public class StoryManager : MonoBehaviour
         return savedNode;
     }
 
+    public void RestoreProgress()
+    {
+        ShowNode(GetSavedStoryNode() ?? startNode, false);
+    }
+
     public void ShowNode(StoryNodeSO node)
     {
         ShowNode(node, true);
@@ -189,6 +202,7 @@ public class StoryManager : MonoBehaviour
         SetImage(characterImage, GetCharacterSprite(node.characterImageIndex));
         RefreshChoices(node);
         RefreshDialogueNavigation(node);
+        NodeShown?.Invoke(node);
 
         if (storyUI != null)
         {
@@ -381,7 +395,7 @@ public class StoryManager : MonoBehaviour
         }
 
         LogButtonClick($"StoryMode：从普通模式进入剧情。nodeID={FormatLogValue(entryNode.nodeID)}。");
-        ShowNode(entryNode, false);
+        ShowNode(entryNode);
     }
 
     /// <summary>
@@ -397,7 +411,7 @@ public class StoryManager : MonoBehaviour
         }
 
         LogButtonClick($"StoryUI：刷新并打开剧情界面。nodeID={FormatLogValue(entryNode.nodeID)}。");
-        ShowNode(entryNode, false);
+        ShowNode(entryNode);
     }
 
     /// <summary>
@@ -406,6 +420,7 @@ public class StoryManager : MonoBehaviour
     /// </summary>
     public void ReturnToNormalMode()
     {
+        StoryClosed?.Invoke();
         ClearGeneratedChoices();
         SetChoiceParentVisible(false);
 
@@ -695,7 +710,8 @@ public class StoryManager : MonoBehaviour
         {
             previousDialogueButton.interactable = !isBranchNode &&
                                                    PlayerData.Instance != null &&
-                                                   PlayerData.Instance.TryPeekPreviousStoryNodeId(out _);
+                                                   PlayerData.Instance.TryPeekPreviousStoryNodeId(out string previous) &&
+                                                   !IsBranchNode(FindNode(previous));
         }
 
         if (nextDialogueButton != null)
@@ -703,7 +719,7 @@ public class StoryManager : MonoBehaviour
             bool hasNextHistory = PlayerData.Instance != null && PlayerData.Instance.TryPeekNextStoryNodeId(out _);
             bool hasNextNode = HasStoryNodeTarget(node?.nextNodeID, "Navigation：检查下一对话按钮目标节点");
             bool canReturnToNormalMode = node != null && node.returnToNormalModeOnNext;
-            nextDialogueButton.interactable = !isBranchNode && (hasNextHistory || hasNextNode || canReturnToNormalMode);
+            nextDialogueButton.interactable = !isBranchNode && (node != null && node.isEnding || hasNextHistory || hasNextNode || canReturnToNormalMode);
         }
     }
 

@@ -190,8 +190,9 @@ public class PlayerManager : MonoBehaviour
     /// </summary>
     public void EnterLittleGame()
     {
-        if (!TryConsumeAction())
+        if (Data == null || !Data.HasSteps)
         {
+            ShowTip();
             return;
         }
 
@@ -223,10 +224,8 @@ public class PlayerManager : MonoBehaviour
 
     public void EnterLittleGameWithConfig(int configIndex)
     {
-        if (Data != null)
-        {
-            Data.selectedWhackGameConfigIndex = Mathf.Max(0, configIndex);
-        }
+        if (!TryConsumeAction()) return;
+        Data.selectedWhackGameConfigIndex = Mathf.Max(0, configIndex);
 
         SceneManager.LoadScene(LittleGameSceneName);
     }

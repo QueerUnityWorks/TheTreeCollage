@@ -13,14 +13,14 @@ MonoBehaviour:
   m_Name: 4004
   m_EditorClassIdentifier: 
   nodeID: 4004
-  speakerName: "\u5C0F\u660E"
-  dialogueText: "\u6211\u51FA\u53BB\u8F6C\u8F6C\u3002"
+  speakerName: "旁白"
+  dialogueText: "父亲伸手要拿第二颗糖。糖纸窸窣响了好久，也没剥开。"
   cgImage: {fileID: 0}
-  characterImageIndex: 0
-  nextNodeID: 4005
+  characterImageIndex: -1
+  nextNodeID: 4010
   returnToNormalModeOnNext: 0
   rewardClue: {fileID: 0}
-  flagOnEnter: 
+  flagOnEnter: ''
   isEnding: 0
   endingType: 0
   choices: []

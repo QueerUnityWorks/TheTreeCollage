@@ -13,14 +13,14 @@ MonoBehaviour:
   m_Name: 1007
   m_EditorClassIdentifier: 
   nodeID: 1007
-  speakerName: "\u7236\u4EB2"
-  dialogueText: "\u4E0D\u4FE1\u662F\u5427\uFF0C\u4ECA\u5929\u5C31\u5E26\u4F60\u53BB\u770B\u770B\u5B9D\u6811\u3002"
+  speakerName: "旁白"
+  dialogueText: "临走，母亲塞给小明一把伞。太阳明晃晃的，伞尖却一滴一滴往下淌水。"
   cgImage: {fileID: 0}
-  characterImageIndex: 1
+  characterImageIndex: -1
   nextNodeID: 2001
   returnToNormalModeOnNext: 1
   rewardClue: {fileID: 0}
-  flagOnEnter: 
+  flagOnEnter: ''
   isEnding: 0
   endingType: 0
   choices: []

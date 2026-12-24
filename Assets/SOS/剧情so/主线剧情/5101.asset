@@ -13,14 +13,14 @@ MonoBehaviour:
   m_Name: 5101
   m_EditorClassIdentifier: 
   nodeID: 5101
-  speakerName: "\u9AD8\u4E2D\u5386\u53F2\u8001\u5E08"
-  dialogueText: "\u56DE\u6765\u5566\u5C0F\u660E\uFF0C\u8981\u4E0D\u8981\u518D\u542C\u8001\u5E08\u8BB2\u4E00\u8BB2\u69D0\u5761\u4E61\u7684\u5386\u53F2\u5462\uFF1F"
+  speakerName: "历史老师"
+  dialogueText: "这纸是我拿去印的。旧矿上剩了半屋子，收废品的都嫌潮。"
   cgImage: {fileID: 0}
   characterImageIndex: 6
   nextNodeID: 5102
   returnToNormalModeOnNext: 0
   rewardClue: {fileID: 0}
-  flagOnEnter: 
+  flagOnEnter: ''
   isEnding: 0
   endingType: 0
   choices: []

@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c79f850537267a4409c033f07ec04f10, type: 3}
+  m_Name: 5015
+  m_EditorClassIdentifier:
+  nodeID: 5015
+  speakerName: "小明"
+  dialogueText: "他提前知道水要上来。既然连逃生的路都找好了，为什么连信也没送出去？"
+  cgImage: {fileID: 0}
+  characterImageIndex: -1
+  nextNodeID: 5011
+  returnToNormalModeOnNext: 0
+  rewardClue: {fileID: 0}
+  flagOnEnter: ''
+  isEnding: 0
+  endingType: 0
+  choices: []

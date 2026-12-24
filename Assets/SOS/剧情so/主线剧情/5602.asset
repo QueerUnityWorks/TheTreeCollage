@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c79f850537267a4409c033f07ec04f10, type: 3}
+  m_Name: 5602
+  m_EditorClassIdentifier:
+  nodeID: 5602
+  speakerName: "小明"
+  dialogueText: "酒能让根须退开，井里的剑能割断藤条。至于灯底下那个人……陈奶奶的糕，得给他留着。"
+  cgImage: {fileID: 0}
+  characterImageIndex: -1
+  nextNodeID: ''
+  returnToNormalModeOnNext: 0
+  rewardClue: {fileID: 0}
+  flagOnEnter: ''
+  isEnding: 0
+  endingType: 0
+  choices:
+  - choiceText: "带酒进树影"
+    nextNodeID: 6001
+    requiredClue: {fileID: 11400000, guid: dbcd32ee97ba2ff45af9a8c3a91c5ca8, type: 2}
+    requiredFlag: ''
+    flagOnChoose: ''
+  - choiceText: "空手冲进树影"
+    nextNodeID: 9000
+    requiredClue: {fileID: 0}
+    requiredFlag: ''
+    flagOnChoose: ''
+  - choiceText: "退回长桌"
+    nextNodeID: 5601
+    requiredClue: {fileID: 0}
+    requiredFlag: ''
+    flagOnChoose: ''

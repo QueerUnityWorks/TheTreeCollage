@@ -13,29 +13,29 @@ MonoBehaviour:
   m_Name: 5102
   m_EditorClassIdentifier: 
   nodeID: 5102
-  speakerName: "\u9AD8\u4E2D\u5386\u53F2\u8001\u5E08"
-  dialogueText: "\u9009\u62E9\u5982\u4F55\u56DE\u5E94\u5386\u53F2\u8001\u5E08\u3002"
+  speakerName: "历史老师"
+  dialogueText: "你小时候也在这儿写过作业。今儿想借什么？"
   cgImage: {fileID: 0}
-  characterImageIndex: 6
-  nextNodeID: 
+  characterImageIndex: -1
+  nextNodeID: ''
   returnToNormalModeOnNext: 0
   rewardClue: {fileID: 0}
-  flagOnEnter: 
+  flagOnEnter: ''
   isEnding: 0
   endingType: 0
   choices:
-  - choiceText: "\u597D\u7684\u8001\u5E08"
+  - choiceText: "找那年的点名册"
     nextNodeID: 5103
     requiredClue: {fileID: 0}
-    requiredFlag: 
-    flagOnChoose: 
-  - choiceText: "\u4E0B\u6B21\u4E00\u5B9A"
-    nextNodeID: 5001
-    requiredClue: {fileID: 0}
-    requiredFlag: 
-    flagOnChoose: 
-  - choiceText: "\u8001\u5E08\u4F60\u77E5\u9053\u8FD9\u5C01\u4FE1\u5417"
-    nextNodeID: 9101
+    requiredFlag: ''
+    flagOnChoose: ''
+  - choiceText: "把父亲的原信交给老师"
+    nextNodeID: 9100
     requiredClue: {fileID: 11400000, guid: a81b1c776df2ea6438719d4d546a9c6e, type: 2}
-    requiredFlag: 
-    flagOnChoose: 
+    requiredFlag: ''
+    flagOnChoose: ''
+  - choiceText: "问卫生所后门的钥匙"
+    nextNodeID: 5006
+    requiredClue: {fileID: 0}
+    requiredFlag: ''
+    flagOnChoose: ''

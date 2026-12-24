@@ -13,14 +13,14 @@ MonoBehaviour:
   m_Name: 7001
   m_EditorClassIdentifier: 
   nodeID: 7001
-  speakerName: "\u65C1\u767D"
-  dialogueText: "\u4F60\u5E94\u8BE5\u5DF2\u7ECF\u5927\u6982\u660E\u767D\u4E86\uFF0C\u8FD9\u79CD\u5B58\u5728\u4E3A\u4EC0\u4E48\u4F1A\u56DE\u5F52\u4E16\u95F4\u3002\u73B0\u5728\uFF0C\u505A\u51FA\u6289\u62E9\u2026\u2026"
+  speakerName: "旁白"
+  dialogueText: "母亲烧了一锅水。父亲把饭盒泡在盆里，拿牙刷慢慢刷掉盒盖上的泥。"
   cgImage: {fileID: 0}
-  characterImageIndex: 10
-  nextNodeID: 7002
+  characterImageIndex: -1
+  nextNodeID: 7010
   returnToNormalModeOnNext: 0
   rewardClue: {fileID: 0}
-  flagOnEnter: 
+  flagOnEnter: ''
   isEnding: 0
   endingType: 0
   choices: []

@@ -14,8 +14,7 @@ public class PlayerData : MonoBehaviour
 {
     private const string DefaultSaveName = "save";
     private const string SaveFileExtension = ".json";
-    private const int MaxSaveSlot = 3;
-    private const string NextSaveSlotPrefsKey = "PlayerData.NextSaveSlot";
+    public const int MaxSaveSlot = 10;
     public static bool loadSaveOnNextAwake = false;
     public static string pendingLoadSaveName = DefaultSaveName;
     public static bool resetDataOnNextAwake = false;
@@ -424,7 +423,6 @@ public class PlayerData : MonoBehaviour
     {
         int slot = GetNextSaveSlot();
         SaveGameSlot(slot);
-        SetNextSaveSlot(slot % MaxSaveSlot + 1);
         return slot;
     }
 
@@ -558,15 +556,60 @@ public class PlayerData : MonoBehaviour
         return NormalizeSaveSlot(slot).ToString();
     }
 
-    public static int GetNextSaveSlot()
+    public readonly struct SlotInfo
     {
-        return NormalizeSaveSlot(PlayerPrefs.GetInt(NextSaveSlotPrefsKey, 1));
+        public readonly int number;
+        public readonly System.DateTime? savedAtUtc;
+
+        public SlotInfo(int number, System.DateTime? savedAtUtc)
+        {
+            this.number = number;
+            this.savedAtUtc = savedAtUtc;
+        }
     }
 
-    private static void SetNextSaveSlot(int slot)
+    // Keep the on-disk slot number independent of the chronological display order.
+    public static SlotInfo[] GetSaveSlots()
     {
-        PlayerPrefs.SetInt(NextSaveSlotPrefsKey, NormalizeSaveSlot(slot));
-        PlayerPrefs.Save();
+        var slots = new SlotInfo[MaxSaveSlot];
+        for (int i = 0; i < slots.Length; i++)
+        {
+            string path = GetSaveFilePath(GetSaveNameForSlot(i + 1));
+            slots[i] = new SlotInfo(i + 1, ReadSaveTime(path));
+        }
+        System.Array.Sort(slots, (a, b) =>
+        {
+            int order = System.Nullable.Compare(b.savedAtUtc, a.savedAtUtc);
+            return order != 0 ? order : a.number.CompareTo(b.number);
+        });
+        return slots;
+    }
+
+    private static System.DateTime? ReadSaveTime(string path)
+    {
+        if (!File.Exists(path)) return null;
+        var modified = File.GetLastWriteTimeUtc(path);
+        try
+        {
+            var metadata = JsonUtility.FromJson<SaveMetadata>(File.ReadAllText(path));
+            long ticks = metadata?.savedAtUtcTicks ?? 0;
+            if (ticks > 0 && ticks <= System.DateTime.MaxValue.Ticks)
+                return new System.DateTime(ticks, System.DateTimeKind.Utc);
+        }
+        catch (System.Exception e) when (e is System.ArgumentException || e is IOException || e is System.UnauthorizedAccessException)
+        {
+            Debug.LogWarning($"存档时间读取失败，使用文件修改时间。{e.Message}");
+        }
+        return modified;
+    }
+
+    public static int GetNextSaveSlot() => GetNextSaveSlot(GetSaveSlots());
+
+    public static int GetNextSaveSlot(SlotInfo[] newestFirst)
+    {
+        foreach (var slot in newestFirst)
+            if (!slot.savedAtUtc.HasValue) return slot.number;
+        return newestFirst[newestFirst.Length - 1].number;
     }
 
     private static int NormalizeSaveSlot(int slot)
@@ -589,6 +632,7 @@ public class PlayerData : MonoBehaviour
     {
         SaveData saveData = new SaveData
         {
+            savedAtUtcTicks = System.DateTime.UtcNow.Ticks,
             steps = steps,
             date = date,
             maxSteps = maxSteps,
@@ -658,7 +702,13 @@ public class PlayerData : MonoBehaviour
     }
 
     [System.Serializable]
-    private class SaveData
+    private class SaveMetadata
+    {
+        public long savedAtUtcTicks;
+    }
+
+    [System.Serializable]
+    private class SaveData : SaveMetadata
     {
         public int steps;
         public int date;

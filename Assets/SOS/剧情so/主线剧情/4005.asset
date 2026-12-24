@@ -13,14 +13,14 @@ MonoBehaviour:
   m_Name: 4005
   m_EditorClassIdentifier: 
   nodeID: 4005
-  speakerName: "\u65C1\u767D"
-  dialogueText: "\u5C0F\u660E\u79BB\u5F00\u4E86\u5BB6\uFF0C\u73B0\u5728\u4ED6\u53EF\u8981\u5E72\u70B9\u6B63\u7ECF\u4E8B\u4E86\uFF0C\u8C03\u67E5\u5B9D\u6811\u3002"
+  speakerName: "旁白"
+  dialogueText: "父亲把果盘扣在桌上。他答应小明，今晚无论谁敲门，都等他回来再开。"
   cgImage: {fileID: 0}
-  characterImageIndex: 10
-  nextNodeID: 5001
-  returnToNormalModeOnNext: 1
+  characterImageIndex: -1
+  nextNodeID: 4200
+  returnToNormalModeOnNext: 0
   rewardClue: {fileID: 0}
-  flagOnEnter: 
+  flagOnEnter: ''
   isEnding: 0
   endingType: 0
   choices: []

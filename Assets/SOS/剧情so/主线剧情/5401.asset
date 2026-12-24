@@ -13,14 +13,14 @@ MonoBehaviour:
   m_Name: 5401
   m_EditorClassIdentifier: 
   nodeID: 5401
-  speakerName: "\u65C1\u767D"
-  dialogueText: "\u6C34\u4E95\u8FB9\uFF0C\u4E95\u5E95\u4F3C\u4E4E\u6709\u4EC0\u4E48\u4E1C\u897F\u3002"
+  speakerName: "旁白"
+  dialogueText: "井壁上有道掉了漆的蓝线。线下三尺，铁链缠着一样细长的东西。"
   cgImage: {fileID: 21300000, guid: 742e0c2bd8354a64491364fb9515e219, type: 3}
-  characterImageIndex: 10
-  nextNodeID: 5402
+  characterImageIndex: -1
+  nextNodeID: 5403
   returnToNormalModeOnNext: 0
   rewardClue: {fileID: 0}
-  flagOnEnter: 
+  flagOnEnter: ''
   isEnding: 0
   endingType: 0
   choices: []

@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c79f850537267a4409c033f07ec04f10, type: 3}
+  m_Name: 4203
+  m_EditorClassIdentifier:
+  nodeID: 4203
+  speakerName: "旁白"
+  dialogueText: "母亲把手绢交给他。果核上生着一圈小孔，迎着光看，像一只缩小的矿灯。"
+  cgImage: {fileID: 0}
+  characterImageIndex: -1
+  nextNodeID: 4204
+  returnToNormalModeOnNext: 0
+  rewardClue: {fileID: 11400000, guid: b35b92c3f839330488076728b36a4013, type: 2}
+  flagOnEnter: ''
+  isEnding: 0
+  endingType: 0
+  choices: []

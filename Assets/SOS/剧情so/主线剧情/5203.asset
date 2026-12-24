@@ -13,14 +13,29 @@ MonoBehaviour:
   m_Name: 5203
   m_EditorClassIdentifier: 
   nodeID: 5203
-  speakerName: "\u536B\u751F\u6240\u5E74\u8F7B\u533B\u751F"
-  dialogueText: "\u533B\u751F\u6C89\u9ED8\uFF0C\u6CA1\u6709\u56DE\u7B54\u3002"
+  speakerName: "年轻医生"
+  dialogueText: "他们说自己都好了。我挨户去找，才发现他们连水烫不烫都分不出来。"
   cgImage: {fileID: 0}
-  characterImageIndex: 7
-  nextNodeID: 5001
+  characterImageIndex: -1
+  nextNodeID: ''
   returnToNormalModeOnNext: 0
   rewardClue: {fileID: 0}
-  flagOnEnter: 
+  flagOnEnter: ''
   isEnding: 0
   endingType: 0
-  choices: []
+  choices:
+  - choiceText: "问他能不能帮忙"
+    nextNodeID: 5213
+    requiredClue: {fileID: 0}
+    requiredFlag: ''
+    flagOnChoose: ''
+  - choiceText: "把父亲的原信交给他"
+    nextNodeID: 9100
+    requiredClue: {fileID: 11400000, guid: a81b1c776df2ea6438719d4d546a9c6e, type: 2}
+    requiredFlag: ''
+    flagOnChoose: ''
+  - choiceText: "回校门口"
+    nextNodeID: 5030
+    requiredClue: {fileID: 0}
+    requiredFlag: ''
+    flagOnChoose: ''

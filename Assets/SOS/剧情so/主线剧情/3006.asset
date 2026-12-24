@@ -13,14 +13,14 @@ MonoBehaviour:
   m_Name: 3006
   m_EditorClassIdentifier: 
   nodeID: 3006
-  speakerName: "\u6811\u795E"
-  dialogueText: "\u81E3\u670D\u2026\u2026\u66F4\u591A\u2026\u2026\u66F4\u591A\u2026\u2026\u624B\u8DB3\u2026\u2026"
-  cgImage: {fileID: 21300000, guid: 5443aef250c0842449b62fec68381c72, type: 3}
-  characterImageIndex: 11
-  nextNodeID: 3007
+  speakerName: "树神"
+  dialogueText: "还差一人。把手给我。替他答一声。"
+  cgImage: {fileID: 0}
+  characterImageIndex: -1
+  nextNodeID: 3020
   returnToNormalModeOnNext: 0
   rewardClue: {fileID: 0}
-  flagOnEnter: 
+  flagOnEnter: ''
   isEnding: 0
   endingType: 0
   choices: []

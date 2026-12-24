@@ -13,14 +13,14 @@ MonoBehaviour:
   m_Name: 3010
   m_EditorClassIdentifier: 
   nodeID: 3010
-  speakerName: "\u7236\u4EB2"
-  dialogueText: "\u770B\u5230\u5565\uFF1F"
+  speakerName: "小明"
+  dialogueText: "爹，灯底下那个人，你看见了吗？"
   cgImage: {fileID: 0}
-  characterImageIndex: 1
+  characterImageIndex: -1
   nextNodeID: 3011
   returnToNormalModeOnNext: 0
   rewardClue: {fileID: 0}
-  flagOnEnter: 
+  flagOnEnter: ''
   isEnding: 0
   endingType: 0
   choices: []

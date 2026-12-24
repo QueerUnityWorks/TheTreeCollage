@@ -13,14 +13,14 @@ MonoBehaviour:
   m_Name: 5201
   m_EditorClassIdentifier: 
   nodeID: 5201
-  speakerName: "\u536B\u751F\u6240\u5E74\u8F7B\u533B\u751F"
-  dialogueText: "\u5C0F\u660E\uFF0C\u73B0\u5728\u79BB\u5F00\u8FD9\u8FD8\u6765\u5F97\u53CA\u2026\u2026"
+  speakerName: "年轻医生"
+  dialogueText: "后门那把锁总算有人来开了？你要找我师父的笔记，就在里间抽屉里。"
   cgImage: {fileID: 0}
   characterImageIndex: 7
   nextNodeID: 5202
   returnToNormalModeOnNext: 0
   rewardClue: {fileID: 0}
-  flagOnEnter: 
+  flagOnEnter: ''
   isEnding: 0
   endingType: 0
   choices: []

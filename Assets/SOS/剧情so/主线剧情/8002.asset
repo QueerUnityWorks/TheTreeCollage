@@ -13,14 +13,14 @@ MonoBehaviour:
   m_Name: 8002
   m_EditorClassIdentifier: 
   nodeID: 8002
-  speakerName: "\u5C0F\u660E"
-  dialogueText: "\u7238\u2026\u2026"
+  speakerName: "小明"
+  dialogueText: "爹，你给他留了条生路。为什么没把信给他？"
   cgImage: {fileID: 21300000, guid: c29aba70a09068d4383fc97b2316cabe, type: 3}
-  characterImageIndex: 0
+  characterImageIndex: -1
   nextNodeID: 8003
   returnToNormalModeOnNext: 0
   rewardClue: {fileID: 0}
-  flagOnEnter: 
+  flagOnEnter: ''
   isEnding: 0
   endingType: 0
   choices: []

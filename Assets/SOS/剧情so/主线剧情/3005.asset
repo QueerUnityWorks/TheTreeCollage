@@ -13,14 +13,14 @@ MonoBehaviour:
   m_Name: 3005
   m_EditorClassIdentifier: 
   nodeID: 3005
-  speakerName: "\u65C1\u767D"
-  dialogueText: "\u65E0\u7A77\u679D\u53F6\u5982\u5206\u5F62\u56FE\u76D8\u8E1E\u4EA4\u9519\u5728\u626D\u66F2\u6811\u5E72\u4E0A\uFF0C\u989C\u8272\u50CF\u8150\u70C2\u6D77\u85FB\u4E00\u6837\u4EE4\u4EBA\u4F5C\u5455\u3002"
-  cgImage: {fileID: 21300000, guid: 5443aef250c0842449b62fec68381c72, type: 3}
-  characterImageIndex: 10
+  speakerName: "旁白"
+  dialogueText: "窗台前坐着一个湿透的青年。他把双黄蛋分成两半，往对面空碗里搁了一半。"
+  cgImage: {fileID: 0}
+  characterImageIndex: -1
   nextNodeID: 3006
   returnToNormalModeOnNext: 0
   rewardClue: {fileID: 0}
-  flagOnEnter: 
+  flagOnEnter: ''
   isEnding: 0
   endingType: 0
   choices: []

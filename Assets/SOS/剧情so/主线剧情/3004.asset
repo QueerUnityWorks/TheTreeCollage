@@ -13,14 +13,14 @@ MonoBehaviour:
   m_Name: 3004
   m_EditorClassIdentifier: 
   nodeID: 3004
-  speakerName: "\u65C1\u767D"
-  dialogueText: "\u5C0F\u660E\u62AC\u8D77\u5934\uFF0C\u4FBF\u4E0D\u518D\u8A00\u8BED\u3002\u4ED6\u770B\u89C1\u4E86\u8D85\u51FA\u8BA4\u77E5\u6781\u9650\u7684\u751F\u7269\uFF0C\u6216\u8BB8\u5E76\u975E\u751F\u7269\u3002"
+  speakerName: "旁白"
+  dialogueText: "小明抬起头。无数细根穿过矿灯的玻璃，拧成一棵倒悬的树。树根尽头，竟是他家亮着灯的厨房。"
   cgImage: {fileID: 21300000, guid: 5443aef250c0842449b62fec68381c72, type: 3}
-  characterImageIndex: 10
+  characterImageIndex: -1
   nextNodeID: 3005
   returnToNormalModeOnNext: 0
   rewardClue: {fileID: 0}
-  flagOnEnter: 
+  flagOnEnter: ''
   isEnding: 0
   endingType: 0
   choices: []

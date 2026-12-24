@@ -13,24 +13,29 @@ MonoBehaviour:
   m_Name: 6003
   m_EditorClassIdentifier: 
   nodeID: 6003
-  speakerName: "\u65C1\u767D"
-  dialogueText: "\u9009\u62E9\u5982\u4F55\u9762\u5BF9\u53E4\u795E\u3002"
-  cgImage: {fileID: 21300000, guid: 307e1917f172f474f8f1e27bf2256508, type: 3}
-  characterImageIndex: 10
-  nextNodeID: 
+  speakerName: "旁白"
+  dialogueText: "灯里浮出父亲的脸。嘴唇一开一合，喊的却是小明的小名。"
+  cgImage: {fileID: 0}
+  characterImageIndex: -1
+  nextNodeID: ''
   returnToNormalModeOnNext: 0
   rewardClue: {fileID: 0}
-  flagOnEnter: 
+  flagOnEnter: ''
   isEnding: 0
   endingType: 0
   choices:
-  - choiceText: "\u51B2\u4E0A\u53BB\u548C\u5B83\u62FC\u4E86"
-    nextNodeID: 9001
-    requiredClue: {fileID: 0}
-    requiredFlag: 
-    flagOnChoose: 
-  - choiceText: "\u559D\u4E0B\u9152\uFF0C\u518D\u7528\u5251\u65A9\u5F00\u679D\u53F6"
+  - choiceText: "泼酒，用锈剑挑开树藤"
     nextNodeID: 6004
-    requiredClue: {fileID: 11400000, guid: dbcd32ee97ba2ff45af9a8c3a91c5ca8, type: 2}
-    requiredFlag: 
+    requiredClue: {fileID: 11400000, guid: f9330ebbcb5d1034280ae5fdfd533ca0, type: 2}
+    requiredFlag: ''
     flagOnChoose: FLAG_FINAL_TREE_WEAKENED
+  - choiceText: "替父亲应一声"
+    nextNodeID: 9010
+    requiredClue: {fileID: 0}
+    requiredFlag: ''
+    flagOnChoose: ''
+  - choiceText: "退回桌边找帮手"
+    nextNodeID: 5601
+    requiredClue: {fileID: 0}
+    requiredFlag: ''
+    flagOnChoose: ''

@@ -104,11 +104,6 @@ public class DayManager : MonoBehaviour
             return;
         }
 
-        if (!playerManager.TryConsumeAction())
-        {
-            return;
-        }
-
         Data.AdvanceDay();
         StartDay();
     }

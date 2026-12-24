@@ -13,14 +13,14 @@ MonoBehaviour:
   m_Name: 3002
   m_EditorClassIdentifier: 
   nodeID: 3002
-  speakerName: "\u5C0F\u660E"
-  dialogueText: "\u7239\u554A\uFF0C\u8FD9\u90FD\u5FEB\u8981\u6A2A\u7A7F\u6574\u4E2A\u6751\u4E86\uFF0C\u8FD8\u53EB\u51E0\u6B65\u8DEF\u5417\u2026\u2026"
+  speakerName: "旁白"
+  dialogueText: "树下挂着一排旧矿灯。父亲一走近，灯就从左到右挨个亮起来。"
   cgImage: {fileID: 0}
-  characterImageIndex: 0
+  characterImageIndex: -1
   nextNodeID: 3003
   returnToNormalModeOnNext: 0
   rewardClue: {fileID: 0}
-  flagOnEnter: 
+  flagOnEnter: ''
   isEnding: 0
   endingType: 0
   choices: []

@@ -13,14 +13,14 @@ MonoBehaviour:
   m_Name: 5006
   m_EditorClassIdentifier: 
   nodeID: 5006
-  speakerName: "\u65C1\u767D"
-  dialogueText: "\u83B7\u5F97\u4E00\u628A\u94C1\u94A5\u5319\u3002"
+  speakerName: "历史老师"
+  dialogueText: "老大夫生前把病历寄存在学校。小大夫要是问起，就说钥匙是我借的。"
   cgImage: {fileID: 0}
-  characterImageIndex: 10
-  nextNodeID: 5001
+  characterImageIndex: -1
+  nextNodeID: 5030
   returnToNormalModeOnNext: 0
   rewardClue: {fileID: 11400000, guid: 66d8c2cd60afba941a9e227aeda7aee1, type: 2}
-  flagOnEnter: 
+  flagOnEnter: ''
   isEnding: 0
   endingType: 0
   choices: []

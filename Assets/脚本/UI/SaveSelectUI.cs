@@ -2,8 +2,7 @@ using TMPro;
 using UnityEngine;
 
 /// <summary>
-/// 固定 3 槽位存档面板。
-/// 存档自动按 1 -> 2 -> 3 -> 1 循环覆盖；读档按钮按编号读取对应槽位。
+/// 旧画布保留的前三个槽位入口。当前界面由 NovelSlots 展示全部存档。
 /// </summary>
 public class SaveSelectUI : MonoBehaviour
 {
@@ -58,7 +57,7 @@ public class SaveSelectUI : MonoBehaviour
     }
 
     /// <summary>
-    /// 按钮入口：自动保存到下一个槽位，1/2/3 循环覆盖。
+    /// 按钮入口：使用 PlayerData 的快速存档规则。
     /// </summary>
     public void SaveNextSlot()
     {

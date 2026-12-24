@@ -13,14 +13,14 @@ MonoBehaviour:
   m_Name: 2006
   m_EditorClassIdentifier: 
   nodeID: 2006
-  speakerName: "\u5C0F\u660E"
-  dialogueText: "\u9648\u7237\u7237\u7684\u8EAB\u4F53\u2026\u2026"
+  speakerName: "旁白"
+  dialogueText: "铁箍已经磨破了皮。小明蹲下去，老人却把脚往后一缩，望着父亲。"
   cgImage: {fileID: 0}
-  characterImageIndex: 0
+  characterImageIndex: -1
   nextNodeID: 2007
   returnToNormalModeOnNext: 0
   rewardClue: {fileID: 0}
-  flagOnEnter: 
+  flagOnEnter: ''
   isEnding: 0
   endingType: 0
   choices: []

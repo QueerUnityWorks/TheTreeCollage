@@ -13,14 +13,14 @@ MonoBehaviour:
   m_Name: 4002
   m_EditorClassIdentifier: 
   nodeID: 4002
-  speakerName: "\u5C0F\u660E"
-  dialogueText: "\u7239\uFF0C\u8FD9\u79CD\u6765\u8DEF\u4E0D\u660E\u7684\u679C\u5B50\u4E0D\u662F\u53EF\u7591\u5230\u5BB6\u4E86\u5417\uFF01\u81F3\u5C11\u7B49\u6211\u5F04\u660E\u767D\u8FD9\u662F\u5565\u518D\u5403\u5427\uFF01"
+  speakerName: "小明"
+  dialogueText: "那个人穿着矿上的衣服。爹，我说出来你别笑，他还坐在咱家窗台前分鸡蛋。"
   cgImage: {fileID: 0}
-  characterImageIndex: 0
+  characterImageIndex: -1
   nextNodeID: 4003
   returnToNormalModeOnNext: 0
   rewardClue: {fileID: 0}
-  flagOnEnter: 
+  flagOnEnter: ''
   isEnding: 0
   endingType: 0
   choices: []

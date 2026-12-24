@@ -13,14 +13,14 @@ MonoBehaviour:
   m_Name: 1004
   m_EditorClassIdentifier: 
   nodeID: 1004
-  speakerName: "\u5C0F\u660E"
-  dialogueText: "\u54CE\u5440\u7239\u65E9\u653E\u5047\u4E0D\u662F\u597D\u4E8B\u5417\uFF1F\u55D3\u5B50\u771F\u597D\u4E86\uFF1F\u6211\u600E\u4E48\u8BB0\u5F97\u524D\u51E0\u4E2A\u6708\u6211\u5988\u8FD8\u8BF4\u4F60\u54B3\u7684\u7761\u4E0D\u7740\uFF1F"
+  speakerName: "旁白"
+  dialogueText: "父亲一把提起两只箱子。小明跟在后头，手里还攥着给他挂的呼吸科号。"
   cgImage: {fileID: 0}
-  characterImageIndex: 0
+  characterImageIndex: -1
   nextNodeID: 1005
   returnToNormalModeOnNext: 0
   rewardClue: {fileID: 0}
-  flagOnEnter: 
+  flagOnEnter: ''
   isEnding: 0
   endingType: 0
   choices: []

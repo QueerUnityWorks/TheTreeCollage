@@ -13,14 +13,14 @@ MonoBehaviour:
   m_Name: 6008
   m_EditorClassIdentifier: 
   nodeID: 6008
-  speakerName: "\u65C1\u767D"
-  dialogueText: "\u5B9B\u82E5\u8113\u6C34\u4E00\u822C\u7684\u7ED3\u6784\u6B63\u5728\u6D88\u878D\u2026\u2026\u4F46\u662F\u7F6A\u4E1A\u5462\uFF1F\u6BD4\u53E4\u795E\u66F4\u6076\u52A3\u7684\u7F6A\u4E1A\u5C1A\u672A\u6D88\u5931\u3002"
-  cgImage: {fileID: 21300000, guid: d6144b59308442542830a1582c9907ff, type: 3}
-  characterImageIndex: 10
+  speakerName: "旁白"
+  dialogueText: "天快亮了。全村一齐响起咳嗽声。有一户人家推开窗，大声问隔壁还有没有去县里的车。"
+  cgImage: {fileID: 0}
+  characterImageIndex: -1
   nextNodeID: 7001
   returnToNormalModeOnNext: 1
   rewardClue: {fileID: 0}
-  flagOnEnter: 
+  flagOnEnter: ''
   isEnding: 0
   endingType: 0
   choices: []

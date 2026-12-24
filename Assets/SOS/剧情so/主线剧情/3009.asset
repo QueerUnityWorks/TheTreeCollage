@@ -13,14 +13,14 @@ MonoBehaviour:
   m_Name: 3009
   m_EditorClassIdentifier: 
   nodeID: 3009
-  speakerName: "\u5C0F\u660E"
-  dialogueText: "\u4F60\u770B\u5230\u4E86\u5417\uFF1F"
+  speakerName: "旁白"
+  dialogueText: "小明躺在家里的竹床上。伞靠在床脚，伞骨弯了，里头兜着一小捧黑煤。"
   cgImage: {fileID: 0}
-  characterImageIndex: 0
+  characterImageIndex: -1
   nextNodeID: 3010
   returnToNormalModeOnNext: 0
   rewardClue: {fileID: 0}
-  flagOnEnter: 
+  flagOnEnter: ''
   isEnding: 0
   endingType: 0
   choices: []

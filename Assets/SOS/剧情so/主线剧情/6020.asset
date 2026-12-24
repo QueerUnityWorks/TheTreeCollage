@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c79f850537267a4409c033f07ec04f10, type: 3}
+  m_Name: 6020
+  m_EditorClassIdentifier:
+  nodeID: 6020
+  speakerName: "旁白"
+  dialogueText: "剑尖撞在管壁上，回声从村子各处涌回来。铁钩一点点弯下去。"
+  cgImage: {fileID: 0}
+  characterImageIndex: -1
+  nextNodeID: ''
+  returnToNormalModeOnNext: 0
+  rewardClue: {fileID: 0}
+  flagOnEnter: ''
+  isEnding: 0
+  endingType: 0
+  choices:
+  - choiceText: "顺着道士指的铁管传声"
+    nextNodeID: 6030
+    requiredClue: {fileID: 0}
+    requiredFlag: FLAG_PIPE
+    flagOnChoose: ''
+  - choiceText: "拼尽全力砍向树干"
+    nextNodeID: 9001
+    requiredClue: {fileID: 0}
+    requiredFlag: ''
+    flagOnChoose: ''
+  - choiceText: "松手逃回长桌"
+    nextNodeID: 5601
+    requiredClue: {fileID: 0}
+    requiredFlag: ''
+    flagOnChoose: ''

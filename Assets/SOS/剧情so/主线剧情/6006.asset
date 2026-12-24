@@ -13,29 +13,29 @@ MonoBehaviour:
   m_Name: 6006
   m_EditorClassIdentifier: 
   nodeID: 6006
-  speakerName: "\u65C1\u767D"
-  dialogueText: "\u5E9E\u5927\u7684\u679D\u53F6\u5982\u6D2A\u6D41\u4E00\u822C\u5411\u7740\u5C0F\u660E\u78BE\u538B\u800C\u53BB\u3002"
-  cgImage: {fileID: 21300000, guid: b5bb1579055e9764d9a09a520de45c67, type: 3}
-  characterImageIndex: 10
-  nextNodeID: 
+  speakerName: "古神"
+  dialogueText: "给他一件能带走的东西。"
+  cgImage: {fileID: 0}
+  characterImageIndex: -1
+  nextNodeID: ''
   returnToNormalModeOnNext: 0
   rewardClue: {fileID: 0}
-  flagOnEnter: 
+  flagOnEnter: ''
   isEnding: 0
   endingType: 0
   choices:
-  - choiceText: "\u5403\u4E0B\u4E39\u836F"
-    nextNodeID: 9001
-    requiredClue: {fileID: 11400000, guid: c4e5e07c44a0bce4e81735ffdcc76bf7, type: 2}
-    requiredFlag: 
-    flagOnChoose: 
-  - choiceText: "\u7EE7\u7EED\u7528\u6B66\u5668\u62B5\u6297"
-    nextNodeID: 9001
-    requiredClue: {fileID: 0}
-    requiredFlag: 
-    flagOnChoose: 
-  - choiceText: "\u4E22\u51FA\u7EA2\u7CD6\u7CD5"
+  - choiceText: "递给他陈奶奶的红糖糕"
     nextNodeID: 6007
     requiredClue: {fileID: 11400000, guid: 6830ebbea8794474589f111b515437a9, type: 2}
-    requiredFlag: 
+    requiredFlag: ''
     flagOnChoose: FLAG_TREE_MEMORY_BROKEN
+  - choiceText: "吞下道观里的丹药"
+    nextNodeID: 9200
+    requiredClue: {fileID: 11400000, guid: c4e5e07c44a0bce4e81735ffdcc76bf7, type: 2}
+    requiredFlag: ''
+    flagOnChoose: ''
+  - choiceText: "用剑抵住灯钩"
+    nextNodeID: 6020
+    requiredClue: {fileID: 0}
+    requiredFlag: ''
+    flagOnChoose: ''

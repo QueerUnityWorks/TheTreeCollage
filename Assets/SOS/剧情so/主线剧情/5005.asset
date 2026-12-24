@@ -13,14 +13,14 @@ MonoBehaviour:
   m_Name: 5005
   m_EditorClassIdentifier: 
   nodeID: 5005
-  speakerName: "\u65C1\u767D"
-  dialogueText: "\u83B7\u5F97\u4E00\u628A\u94DC\u94A5\u5319\u3002"
+  speakerName: "小明"
+  dialogueText: "原来他爬到过这儿。离井口，就剩三尺。"
   cgImage: {fileID: 0}
-  characterImageIndex: 10
-  nextNodeID: 5001
+  characterImageIndex: -1
+  nextNodeID: 5040
   returnToNormalModeOnNext: 0
   rewardClue: {fileID: 11400000, guid: f7b530328c220b64585bb3980bd96d43, type: 2}
-  flagOnEnter: 
+  flagOnEnter: ''
   isEnding: 0
   endingType: 0
   choices: []
